@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Punnama Webpage</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <style>
+      .aqua {
+        color: rgb(247, 223, 64);
+      }
+      .label {
+        color: rgb(255, 166, 0);
+      }
+      .inf {
+        color: rgb(5, 189, 127);
+      }
+      body {
+        background-color: rgb(0, 0, 0);
+      }
+      #mypic {
+        border-radius: 30px;
+        border: solid 3px pink;
+      }
+      .container {
+        
+        max-width: 800px;
+        margin: 185px auto;
+        padding: 20px;
+        background-color: #111;
+        border-radius: 10px;
+      }
+      a {
+        color: rgb(49, 121, 254);
+      }
+      a {
+        text-decoration: underline;
+      }
+      .carousel {
+        width: 400px;
+        height: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="d-flex justify-content-center mt-3">
+      <div
+        id="carouselExampleAutoplaying"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="https://cdn.pixabay.com/photo/2021/08/01/17/31/path-6514885_1280.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://cdn.pixabay.com/photo/2021/08/27/18/50/water-6579313_1280.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://cdn.pixabay.com/photo/2024/01/18/10/07/sunset-8516639_1280.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="d-flex justify-content-center mt-xxl-5">
+        <img
+          src="https://mihtvcbzguzkvfwnlnem.supabase.co/storage/v1/object/public/user-images/U5447c1a665091d4cc01803728afeef61/klaeng%20Logo%20Rotate%20don't%20stack%20frame.png"
+          alt="ตราโรงเรียนแกลง"
+          width="100px"
+          height="100px"
+        />
+      </div>
+      <div class="d-flex justify-content-center">
+        <h1 id="school" class="aqua"></h1>
+      </div>
+      <h6 id="profile" style="color: white"></h6>
+      <a href="https://www.klaeng.ac.th/web2023/"
+        ><h4 style="font-size: 15px; color: rgb(167, 214, 255)" class="inf">
+          เข้าชมเว็บโรงเรียนแกลง วิทยสถาวร
+        </h4></a
+      >
+
+      <img
+        id="mypic"
+        src="profile.jpg"
+        alt="รูปของฉัน"
+        width="150px"
+        height="150px"
+      />
+      <img
+        src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDlqMnYwd3pxMHd4c3hpeDd5bHRkMXo2NXN1cXRkbXE1MmZxdTJhZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/10a8AOSeP6Rqfu/giphy.gif"
+        alt=""
+        width="190px"
+      />
+    </div>
+    <div
+      style="color: aliceblue; background-color: rgb(42, 42, 42)"
+      class="d-flex justify-content-center"
+    >
+      <footer>
+        <img
+          src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcm93ZGsyazJmcTZpNHhhaXZua29kYXRidzB5MXh0emducDI1Zm5oNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/4rnZuh6zpBRhctwjhm/giphy.gif"
+          alt=""
+          width="30px"
+        />
+        @2025 copy write by <span style="color: pink" id="name_en2"></span>
+        <img
+          src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcm93ZGsyazJmcTZpNHhhaXZua29kYXRidzB5MXh0emducDI1Zm5oNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/4rnZuh6zpBRhctwjhm/giphy.gif"
+          alt=""
+          width="30px"
+        />
+      </footer>
+    </div>
+    <script>
+      let punnama = [
+        "Punnama Chookaow",
+        "ปุณณมา ชูขาว",
+        "5/5",
+        'แกลง "วิทยสถาวร"',
+        "090-219-4455",
+        "Punnamachookaow51@gmail.com",
+        "14/4 ม.2 ต.กระแสบน อ.แกลง จ.ระยอง",
+      ];
+      let emoji = [
+        "🎁 Name : ",
+        "❤️‍🔥 ชื่อ-สกุล : ",
+        "🎀 ระดับชั้น : ",
+        "🎊 โรงเรียน : ",
+        "💓 เบอร์โทร : ",
+        "💝 Email : ",
+        "💘 Address : ",
+      ];
+      window.onload = () => {
+        document.getElementById("school").innerHTML = punnama[3];
+        for (let i = 0; i < punnama.length; i++) {
+          document.getElementById("profile").innerHTML +=
+            "<br>" + emoji[i] + punnama[i];
+        }
+      };
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
